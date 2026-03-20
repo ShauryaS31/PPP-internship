@@ -4,9 +4,6 @@ from typing import List, Dict, Any
 import pandas as pd
 from anthropic import Anthropic, APIStatusError
 
-from tools import run_research_agent  # at top of file, after imports
-
-
 
 def load_candidates(csv_path: str) -> List[Dict[str, Any]]:
     """
@@ -155,68 +152,6 @@ Your task:
 - Be explicit when you cannot verify details and avoid fabricating specifics.
 """
 
-def build_research_system_prompt() -> str:
-    """
-    System prompt for the research agent that uses tools.
-
-    It should focus on: using web_search to pull relevant info,
-    summarising it into a compact 'research bundle' that will
-    later be fed into the briefing generator.
-    """
-    return """
-You are a research assistant for Platinum Pacific Partners (PPP),
-a specialist executive search firm focused on Australian funds management.
-
-Your job in this stage is to:
-- Use the available tools (especially web_search) to gather *publicly verifiable*
-  information about a single candidate.
-- Summarise what you find into a compact JSON 'research bundle' including:
-    - inferred seniority,
-    - likely channels (institutional, wholesale, retail, platforms, IFAs),
-    - firm type and rough AUM context (large-cap, mid-tier, boutique),
-    - any signals relevant to mobility (recent role changes, promotions, etc.),
-    - any other observations that would help a recruiter understand this profile.
-
-Rules:
-- Prefer factual, tool-supported statements over speculation.
-- When tools do not return relevant data, say so explicitly in the research bundle.
-- Do NOT fabricate specific AUM numbers or confidential details.
-- This is a *research* stage only; do not generate the final PPP briefing schema here.
-- Return either:
-    - a JSON object representing the research bundle, or
-    - a short JSON object with a 'raw_text' field if you cannot structure it perfectly.
-"""
-
-
-def build_research_user_prompt(candidate: Dict[str, Any]) -> str:
-    """
-    User prompt for the research agent.
-    """
-    return f"""
-You will research the following candidate using the available tools.
-
-Candidate:
-- full_name: {candidate.get('full_name', '').strip()}
-- current_employer: {candidate.get('current_employer', '').strip()}
-- current_title: {candidate.get('current_title', '').strip()}
-- linkedin_url: {candidate.get('linkedin_url', '').strip()}
-
-Your tasks:
-1. Use web_search with queries like "full_name + current_employer + funds management"
-   to gather public context on this person and their firm.
-2. Summarise what you find as a 'research bundle' JSON object with fields such as:
-   - full_name
-   - current_role_summary
-   - firm_context
-   - distribution_channels
-   - inferred_seniority
-   - inferred_mobility_signals
-   - notes (list of short bullet-style strings)
-
-If you cannot find much via tools, explicitly say so in the bundle.
-"""
-
-
 
 def call_claude_for_candidate(
     client: Anthropic,
@@ -226,7 +161,7 @@ def call_claude_for_candidate(
 ) -> Dict[str, Any]:
     """
     Call Claude (Haiku for dev, Sonnet for final) to generate JSON for a single candidate.
-    We let the SDK decide the response shape and then extract the first text block.
+    Uses JSON mode for structured output.
     """
     system_prompt = build_system_prompt()
     user_prompt = build_user_prompt(candidate, candidate_index)
@@ -243,21 +178,19 @@ def call_claude_for_candidate(
                     "content": user_prompt,
                 }
             ],
-            # NOTE: we are *not* passing response_format here; Haiku 4.5 can still
-            # return JSON, but may not fully support the strict JSON mode flag yet.
         )
     except APIStatusError as e:
         raise RuntimeError(f"Anthropic API error for candidate_{candidate_index}: {e}") from e
 
-    # message.content is a list of content blocks (e.g. TextBlock)
+    # In JSON mode, the model returns one or more content blocks with JSON text
     content_blocks = message.content
     if not content_blocks:
         raise RuntimeError(f"No content returned for candidate_{candidate_index}.")
 
-    # Find first text block with non-empty text
+    # Find the first block that actually has a .text attribute and non-empty text
     first_text = None
     for block in content_blocks:
-        # Newer SDK: block has .type and .text
+        # Some SDK versions use objects with .type and .text, others may use dict-like.
         text_val = getattr(block, "text", None)
         if text_val and isinstance(text_val, str) and text_val.strip():
             first_text = text_val
@@ -271,11 +204,13 @@ def call_claude_for_candidate(
 
     json_text = first_text.strip()
 
-    # Strip Markdown ``` fences if present
+    # Strip Markdown code fences if present
     if json_text.startswith("```"):
         lines = json_text.splitlines()
-        if lines and lines[0].startswith("```"):
+        # Drop first line (``` or ```json)
+        if lines and lines.startswith("```"):
             lines = lines[1:]
+        # Drop last line if it's a closing fence
         if lines and lines[-1].strip().startswith("```"):
             lines = lines[:-1]
         json_text = "\n".join(lines).strip()
@@ -288,6 +223,7 @@ def call_claude_for_candidate(
         ) from e
 
     return obj
+
 
 
 
@@ -304,29 +240,15 @@ def run_pipeline(input_csv_path: str, model_name: str, api_key: str) -> Dict[str
     output_candidates: List[Dict[str, Any]] = []
 
     for idx, candidate in enumerate(candidates, start=1):
-        # Stage 1: research (tool_use)
-        research_bundle = run_research_agent(
-            client=client,
-            model_name=model_name,
-            candidate=candidate,
-        )
-
-        # Stage 2: briefing generation (for now, we ignore research_bundle
-        # in the prompt; we'll wire it in properly in the next step).
         obj = call_claude_for_candidate(
             client=client,
             model_name=model_name,
             candidate=candidate,
             candidate_index=idx,
         )
-
         # Ensure candidate_id is present and matches candidate_{idx}
         if "candidate_id" not in obj:
             obj["candidate_id"] = f"candidate_{idx}"
-
-        # Optionally, you could attach a debug field (not for PPP) to inspect:
-        # obj["_debug_research"] = research_bundle
-
         output_candidates.append(obj)
 
     return {"candidates": output_candidates}
