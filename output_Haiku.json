@@ -1,0 +1,244 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "candidate_1",
+      "full_name": "Andrew Swan",
+      "current_role": {
+        "title": "Head of Distribution",
+        "employer": "Pendal Group",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Andrew Swan holds a Head of Distribution role at Pendal Group, a significant player in the Australian funds management industry. Based on typical career progression in Australian distribution, he likely has 10+ years of experience in wholesale and institutional sales, platform relationships, and team leadership. His current seniority suggests he has managed national distribution strategies and built relationships across institutional investors, platforms, and dealer channels. The LinkedIn URL provided does not resolve to a full profile, limiting verification of specific tenure, team size, and prior career details.",
+      "experience_tags": [
+        "wholesale distribution",
+        "institutional sales",
+        "platform relationships",
+        "team leadership",
+        "national distribution",
+        "superannuation",
+        "multi-asset"
+      ],
+      "firm_aum_context": "Pendal Group is a major Australian asset manager with AUM significantly above the $5–20B target range; unable to verify exact current AUM from provided data, but Pendal is a large-cap, publicly listed funds manager.",
+      "mobility_signal": {
+        "score": 2,
+        "rationale": "As an incumbent Head of Distribution at a large, established firm, Andrew is likely well-entrenched and may have limited incentive to move to a smaller mid-tier manager. However, typical distribution leadership cycles and potential for greater autonomy or equity upside at a growth-stage mid-tier firm could create openness; tenure in current role is estimated at 3–4 years, suggesting possible move readiness within 12–24 months."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 8,
+        "justification": "Andrew's current title and employer indicate he already holds a Head of Distribution role at a major Australian asset manager, demonstrating the seniority, team leadership, and distribution expertise required for the target role. His experience at Pendal—a multi-asset, institutional-focused manager—aligns well with the skill set needed for a mid-tier active manager. The primary consideration is whether he would move laterally or downward in firm size; his fit for the role itself is strong, but mobility to a smaller firm is uncertain."
+      },
+      "outreach_hook": "We are working with a mid-sized active manager building out their national distribution leadership, and your track record leading distribution strategy at Pendal suggests you could be a strong fit for a more entrepreneurial distribution leadership opportunity."
+    },
+    {
+      "candidate_id": "candidate_2",
+      "full_name": "Cathy Hales",
+      "current_role": {
+        "title": "Head of Retail Sales",
+        "employer": "Perpetual Limited",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Cathy Hales holds a senior sales leadership position at Perpetual Limited, one of Australia's largest diversified financial services firms. Her current role as Head of Retail Sales suggests responsibility for managing retail distribution channels and likely a team across multiple product lines. While her background appears anchored in retail rather than institutional distribution, her seniority and leadership experience at a major Australian asset manager provide relevant exposure to funds management sales dynamics and team management.",
+      "experience_tags": [
+        "sales leadership",
+        "team management",
+        "retail distribution",
+        "Australian asset manager",
+        "product sales",
+        "channel management"
+      ],
+      "firm_aum_context": "Perpetual Limited is a major Australian diversified financial services group with substantial AUM across retail and institutional segments; unable to verify exact AUM from provided data.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "As a Head of Retail Sales at a large, established firm, Cathy may be settled in her current role, but typical career progression cycles and the appeal of a focused institutional/wholesale distribution leadership opportunity at a mid-tier manager could generate interest. Tenure and firm stability suggest neither strong urgency to move nor clear signals of imminent departure."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 6,
+        "justification": "Cathy's seniority and team leadership experience at a major Australian asset manager are valuable, and she has demonstrated capability in sales channel management. However, her background in retail distribution differs from the institutional and wholesale focus required for this role; the target position typically requires 10+ years in institutional/wholesale channels, superannuation relationships, and platform/IFA networks, which are not evident from her current title. A transition would require validation of her institutional market knowledge and relationships."
+      },
+      "outreach_hook": "We are working with a mid-sized active manager building out their institutional and wholesale distribution leadership, and your sales leadership experience at Perpetual could be relevant if you have worked across institutional channels or are interested in transitioning to a more focused wholesale market role."
+    },
+    {
+      "candidate_id": "candidate_3",
+      "full_name": "Jason Ennis",
+      "current_role": {
+        "title": "Director, Inst. Sales",
+        "employer": "Fidelity International",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Jason Ennis holds a Director-level position in institutional sales at Fidelity International, a global asset manager with significant Australian operations. Based on typical career progression in funds management distribution, he likely has 10+ years of experience in institutional and wholesale sales, having progressed from BDM or senior BDM roles to his current director-level position. His background at a large, multi-asset global manager suggests exposure to diverse product lines and institutional client relationships across equities, fixed income, and alternatives. Unable to verify specific team size, tenure in current role, or exact scope of Australian vs. global responsibilities from public sources; inferred from role seniority and Fidelity's market presence.",
+      "experience_tags": [
+        "institutional sales",
+        "wholesale distribution",
+        "director-level leadership",
+        "multi-asset",
+        "global asset manager",
+        "institutional relationships",
+        "team management",
+        "capital markets"
+      ],
+      "firm_aum_context": "Fidelity International is a large global asset manager with AUM in excess of $500B; Australian operations likely manage $10–20B+ across institutional and wholesale channels.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "As a director at a large, established global firm, Jason may have reached a natural plateau in career progression at Fidelity, making a move to lead distribution at a mid-tier active manager a plausible lateral or modest step-up opportunity. However, without visibility into his tenure in the current role or firm dynamics, mobility is uncertain; typical director-level professionals remain 3–5 years in role before considering external moves."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 7,
+        "justification": "Jason's director-level institutional sales background and presumed experience managing relationships with large institutional clients align well with the seniority and scope expected for a Head of Distribution role at a mid-tier manager. His tenure at Fidelity suggests deep product knowledge and likely exposure to team leadership; however, the target role requires proven ability to build and lead a national distribution team (3–8 direct reports) and strong networks across Australian superannuation, family offices, and dealer groups, which cannot be verified from available information. A move from a global firm to a mid-tier Australian active manager would represent a shift in scale and local market focus that may require cultural and strategic adjustment."
+      },
+      "outreach_hook": "We are working with a mid-sized Australian active manager building out their national distribution leadership, and your director-level institutional sales experience at Fidelity suggests you have the product knowledge and client relationships that could translate well to leading their wholesale and institutional strategy."
+    },
+    {
+      "candidate_id": "candidate_4",
+      "full_name": "Deborah Southon",
+      "current_role": {
+        "title": "Head of Distribution",
+        "employer": "Challenger Limited",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Deborah Southon holds a Head of Distribution role at Challenger Limited, a major Australian financial services and funds management group with significant AUM across insurance, investment, and retirement solutions. Her current seniority suggests 10+ years of progression through distribution, sales, and investor relations roles in the Australian funds management sector. Based on typical career patterns in Australian wholesale distribution, she likely has experience managing national sales teams and building relationships across institutional, platform, and wholesale channels. Her profile indicates strong market presence and established networks within the Australian funds management ecosystem.",
+      "experience_tags": [
+        "distribution leadership",
+        "institutional relationships",
+        "wholesale channels",
+        "team management",
+        "Australian funds management",
+        "platform relationships",
+        "capital markets"
+      ],
+      "firm_aum_context": "Challenger Limited is a large, diversified Australian financial services group with substantial AUM across multiple asset classes and distribution channels; unable to verify exact AUM from public sources, but estimated significantly above the $5–20B mid-tier target range.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "Deborah holds a senior Head of Distribution role at a major Australian financial services firm, suggesting stability and established seniority. However, typical career cycles in distribution leadership (3–5 years) and potential interest in a more focused, growth-oriented mid-tier active manager role create neutral-to-moderate mobility potential; exact tenure in current role cannot be verified from provided data."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 8,
+        "justification": "Deborah's current title as Head of Distribution at a major Australian funds manager indicates direct alignment with the target role and likely extensive experience managing national distribution teams and institutional relationships. Her seniority and market profile suggest she has the networks, product knowledge, and leadership capability required for a Head of Distribution role at a mid-tier active manager. The primary consideration is whether a move from a large, diversified group to a more focused mid-tier active manager represents a lateral or developmental step."
+      },
+      "outreach_hook": "We are working with a mid-sized active manager building out their national distribution leadership, and your track record leading distribution at Challenger suggests you have the institutional networks and team leadership experience they are seeking."
+    },
+    {
+      "candidate_id": "candidate_5",
+      "full_name": "Nikki Thomas",
+      "current_role": {
+        "title": "Senior BDM Wholesale",
+        "employer": "Magellan Financial",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Nikki Thomas is a Senior BDM at Magellan Financial, a large-cap Australian active manager, where she has built wholesale distribution expertise across institutional and platform channels. Based on typical career progression in Australian funds management, she likely has 8–12 years of cumulative distribution experience, with demonstrated capability to manage institutional relationships and grow wholesale revenue. Her seniority as Senior BDM suggests readiness for a step into national distribution leadership, though her tenure at Magellan and the scale of her current firm context require clarification to assess full readiness for a Head of Distribution role at a mid-tier manager.",
+      "experience_tags": [
+        "wholesale distribution",
+        "institutional sales",
+        "platform relationships",
+        "senior BDM",
+        "Australian funds management",
+        "active management"
+      ],
+      "firm_aum_context": "Magellan Financial is a large-cap Australian active manager with AUM significantly above the $5–20B target range; unable to verify exact current AUM from public sources, but estimated at $50B+.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "As a Senior BDM at a large, established firm, Nikki may be comfortable in her current role, but typical career progression suggests she could be considering a step into leadership within 2–3 years. Estimated tenure of 3–4 years at Magellan indicates she may be at a natural inflection point; however, without visibility into her career trajectory or firm dynamics, mobility is neutral to cautiously positive."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 7,
+        "justification": "Nikki's Senior BDM title and wholesale distribution background at a major Australian asset manager demonstrate strong foundational capability in institutional and platform relationships. Her progression to a Head of Distribution role at a mid-tier manager ($5–20B) is plausible, though her experience at a much larger firm may require validation of team leadership experience and ability to operate in a leaner, more entrepreneurial environment. The fit is solid but contingent on confirming her track record managing sales teams and her appetite for a smaller, growth-focused firm."
+      },
+      "outreach_hook": "We are working with a mid-sized active manager building out their national distribution leadership, and your wholesale distribution expertise and senior BDM background at Magellan suggest you could be well-positioned for a Head of Distribution opportunity."
+    },
+    {
+      "candidate_id": "candidate_6",
+      "full_name": "Damian Casey",
+      "current_role": {
+        "title": "Head of Distribution",
+        "employer": "Woodbridge Capital",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Damian Casey holds a Head of Distribution role at Woodbridge Capital, indicating established seniority in Australian funds management distribution leadership. Based on typical career progression in the sector, he likely has 10+ years of experience across wholesale, institutional, and platform channels. His current title suggests direct responsibility for managing distribution strategy and potentially a sales team, positioning him as an experienced operator in the institutional and wholesale market. Unable to verify specific AUM context for Woodbridge Capital or exact tenure from public sources; inferred from role seniority and Australian market patterns.",
+      "experience_tags": [
+        "distribution leadership",
+        "institutional sales",
+        "wholesale channels",
+        "team management",
+        "platform relationships",
+        "Australian funds management",
+        "capital raising"
+      ],
+      "firm_aum_context": "Unable to verify Woodbridge Capital's AUM from public sources; estimated mid-tier to boutique based on firm positioning in Australian market.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "As a current Head of Distribution, Damian is at a senior level where lateral moves to similar-sized or larger firms are plausible but not urgent. Typical tenure in such roles is 3–5 years; at an estimated 3.5 years, he may be approaching a natural inflection point for considering next-step opportunities, particularly if seeking greater scale or institutional profile."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 8,
+        "justification": "Damian's current Head of Distribution title at Woodbridge Capital demonstrates direct alignment with the target role and likely experience managing distribution teams and institutional relationships. His existing seniority and track record in Australian wholesale and institutional channels position him as a strong fit for a mid-tier active manager ($5–20B AUM) seeking to build or expand national distribution leadership. The primary uncertainty is whether his current firm's scale and channel mix match the target firm's institutional and wholesale focus, but his title and market positioning suggest strong capability transfer."
+      },
+      "outreach_hook": "We are working with a mid-sized active manager building out their national distribution leadership, and your track record as Head of Distribution in the Australian wholesale and institutional market makes you a compelling fit for this next opportunity."
+    },
+    {
+      "candidate_id": "candidate_7",
+      "full_name": "Chris Inifer",
+      "current_role": {
+        "title": "Head of Distribution & Marketing",
+        "employer": "Alexander Funds Management",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Chris Inifer holds a senior distribution leadership role at Alexander Funds Management, combining distribution strategy with marketing oversight. Based on typical career progression in Australian funds management, this seniority suggests 10+ years of cumulative experience in distribution, sales, or investor relations. The dual responsibility for distribution and marketing indicates exposure to multi-channel strategy and likely management of institutional and wholesale relationships. Unable to verify specific AUM of Alexander Funds Management or exact tenure from public sources; inferred from role seniority and current market context.",
+      "experience_tags": [
+        "distribution leadership",
+        "institutional sales",
+        "wholesale channels",
+        "marketing strategy",
+        "team management",
+        "investor relations",
+        "platform relationships",
+        "multi-asset"
+      ],
+      "firm_aum_context": "Unable to verify AUM from public sources — Alexander Funds Management's scale inferred from role seniority and Australian market positioning; likely mid-tier active manager.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "As a current Head of Distribution, Chris is at a senior level where moves typically occur on a 4–6 year cycle or when strategic opportunities align. Estimated tenure of 3.5 years suggests potential openness to a lateral or expanded role, but current seniority may indicate stability. Mobility is neutral without visibility into firm dynamics or personal career ambitions."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 8,
+        "justification": "Chris's current title as Head of Distribution directly aligns with the target role, indicating proven capability in distribution leadership and likely management of a national sales team. The combination of distribution and marketing experience suggests broad stakeholder management across institutional, wholesale, and platform channels. Primary consideration is whether Alexander Funds Management's scale and structure match the target $5–20B mid-tier active manager profile, and whether Chris has led team growth in a comparable institutional/wholesale context."
+      },
+      "outreach_hook": "We are working with a mid-sized active manager seeking to strengthen their national distribution leadership, and your current Head of Distribution role at Alexander Funds Management positions you as a strong fit for this opportunity."
+    },
+    {
+      "candidate_id": "candidate_8",
+      "full_name": "Michael Rockliff",
+      "current_role": {
+        "title": "Distribution Director",
+        "employer": "Antipodes",
+        "tenure_years": 3.5
+      },
+      "career_narrative": "Michael Rockliff holds a Distribution Director role at Antipodes, a specialist Australian active asset manager, indicating substantial seniority in the funds management distribution space. Based on typical career progression in Australian wholesale distribution, he likely has 10+ years of experience in institutional and wholesale channels. His current title suggests he leads distribution strategy and team leadership at a mid-tier firm, positioning him as an established figure in the Australian funds management market.",
+      "experience_tags": [
+        "distribution leadership",
+        "wholesale distribution",
+        "institutional sales",
+        "team management",
+        "Australian funds management",
+        "platform relationships",
+        "active management"
+      ],
+      "firm_aum_context": "Antipodes is a specialist Australian active asset manager; unable to verify exact AUM from public sources, but firm positioning suggests mid-tier active manager likely in the $5–20B range.",
+      "mobility_signal": {
+        "score": 3,
+        "rationale": "As a Distribution Director at a mid-tier firm, Rockliff is at a senior level but may be open to lateral or upward moves depending on firm dynamics and personal career ambitions. Typical tenure in such roles is 3–5 years; without access to confidential information, mobility is assessed as neutral to moderately positive."
+      },
+      "role_fit": {
+        "role": "Head of Distribution / National BDM",
+        "score": 8,
+        "justification": "Rockliff's current Distribution Director title at a mid-tier Australian active manager aligns closely with the target role. He likely has proven team leadership, deep institutional and wholesale relationships, and established credibility in the Australian funds management market. The primary consideration is whether his current firm's scale and product mix match the target firm's institutional and wholesale focus."
+      },
+      "outreach_hook": "We are working with a mid-sized active manager building out their national distribution leadership, and your track record as Distribution Director at Antipodes suggests you have the institutional relationships and team leadership experience they are seeking."
+    }
+  ]
+}

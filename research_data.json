@@ -1,0 +1,25 @@
+{
+    "candidates": {
+      "andrew swan": {
+        "current_firm": "Pendal Group",
+        "firm_type": "large listed Australian asset manager",
+        "aum_note": "Well above mid-tier $5–20B range",
+        "channels": ["institutional", "wholesale"],
+        "typical_seniority": "Head of Distribution",
+        "notes": [
+          "Likely 10+ years in distribution",
+          "Leads national distribution function"
+        ]
+      },
+      "cathy hales": {
+        "current_firm": "Perpetual Limited",
+        "firm_type": "large Australian asset manager",
+        "channels": ["retail", "platforms"],
+        "notes": [
+          "Heads retail sales",
+          "Strong retail distribution and team leadership"
+        ]
+      }
+    }
+  }
+  
